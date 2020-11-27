@@ -2,3 +2,6 @@ Welcome to the Co2Zeiger wiki!
 Um besser die CO2 Belastung / konzentration abschätzen zu können kann man diese Anzeige nutzen
 
 ![Die Anzeige](https://github.com/fpf2000/Co2Zeiger/blob/main/bilder/Co2AnzeigeFront_Back%20K.png)
+
+Als Uhr auch möglich
+
