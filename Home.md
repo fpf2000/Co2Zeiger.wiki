@@ -9,4 +9,4 @@ Als Uhr auch möglich
 
 oder als LED Dome (Recycelt aus LED Lampe)
 
-![LED Dome Anzeiger](bilder/Co2AnzeigeLeD_Dome.png)
+![LED Dome Anzeiger](https://github.com/fpf2000/Co2Zeiger/blob/main/bilder/Co2AnzeigeLeD_Dome.png?raw=true)
